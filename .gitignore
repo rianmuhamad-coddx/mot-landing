@@ -36,6 +36,10 @@ yarn-error.log*
 # vercel
 .vercel
 
+# lockfile (force Vercel to regenerate)
+package-lock.json
+package-lock.json
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
